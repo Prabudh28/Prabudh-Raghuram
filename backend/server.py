@@ -112,7 +112,7 @@ async def get_admin_messages(authorization: str = Header(None)):
     token = authorization.split(" ")[1]
     if token not in admin_tokens:
         raise HTTPException(status_code=401, detail="Invalid token")
-    contacts = await db.contact_messages.find({}, {"_id": 0}).sort("timestamp", -1).to_list(1000)
+    contacts = await db.contact_messages.find({}, {"_id": 0}).sort("timestamp", -1).to_list(100)
     return contacts
 
 
