@@ -73,7 +73,7 @@ async def create_contact(input_data: ContactMessageCreate):
 
 @api_router.get("/contact", response_model=List[ContactMessage])
 async def get_contacts():
-    contacts = await db.contact_messages.find({}, {"_id": 0}).to_list(1000)
+    contacts = await db.contact_messages.find({}, {"_id": 0}).to_list(100)
     return contacts
 
 
