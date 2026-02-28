@@ -54,6 +54,10 @@ class StatusCheckCreate(BaseModel):
     client_name: str
 
 
+class AdminLogin(BaseModel):
+    password: str
+
+
 @api_router.get("/")
 async def root():
     return {"message": "Prabudh Raghuram Portfolio API"}
