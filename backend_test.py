@@ -11,6 +11,7 @@ class PortfolioAPITester:
         self.tests_run = 0
         self.tests_passed = 0
         self.failed_tests = []
+        self.admin_token = None
 
     def log_result(self, test_name, success, details=""):
         """Log test result"""
