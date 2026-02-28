@@ -38,19 +38,6 @@ export const experienceData = [
     tags: ["Consulting", "Sustainability", "Strategy"]
   },
   {
-    title: "Customer Team Member",
-    company: "The Co-operative Group",
-    location: "London, UK",
-    dates: "Feb 2025 - Present",
-    bullets: [
-      "Support daily store operations/logistics ensuring accuracy of POS and inventory systems.",
-      "Serve 150+ customers daily with <0.01% transactional error, supporting end-of-day cash reconciliations.",
-      "Provided ground-up expertise on retail data flows to ensure accuracy and integrity of store data.",
-      "Recognised opportunities to implement effective logistics strategies during peak hours."
-    ],
-    tags: ["POS Systems", "Data Integrity", "Operations"]
-  },
-  {
     title: "Student Consultant",
     company: "University of Westminster x Practera",
     location: "London, UK",
