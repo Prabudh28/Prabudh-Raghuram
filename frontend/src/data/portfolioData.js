@@ -1,42 +1,15 @@
 export const experienceData = [
   {
-    title: "Student Consultant",
-    company: "University of Westminster x Practera",
-    location: "London, UK",
-    dates: "Jun 2025 - Jul 2025",
+    title: "Student Technical Coordinator",
+    company: "East West Institute of Technology (VTU)",
+    location: "Bengaluru, India",
+    dates: "2018 - 2022",
     bullets: [
-      "Performed comprehensive PESTLE and SWOT analysis for Baby Bambinos, a UK-based startup, incorporating consumer behaviour and sustainability trends from 20+ industry reports and 500+ consumer data points.",
-      "Facilitated a strategic growth report forecasting a 15% rise in market share.",
-      "Coordinated a 7-member team for stakeholder presentations and technical business advice.",
-      "Received Westminster Employability Platinum Award for project execution."
+      "Provided hands-on technical support for university computer labs, troubleshooting hardware and software issues.",
+      "Managed departmental website and created advertising materials (posters, magazines, logos).",
+      "Served as technical support during college festivals, setting up equipment and offering on-site troubleshooting."
     ],
-    tags: ["PESTLE", "SWOT", "Data Analysis", "Strategy"]
-  },
-  {
-    title: "Customer Team Member",
-    company: "The Co-operative Group",
-    location: "London, UK",
-    dates: "Feb 2025 - Present",
-    bullets: [
-      "Support daily store operations/logistics ensuring accuracy of POS and inventory systems.",
-      "Serve 150+ customers daily with <0.01% transactional error, supporting end-of-day cash reconciliations.",
-      "Provided ground-up expertise on retail data flows to ensure accuracy and integrity of store data.",
-      "Recognised opportunities to implement effective logistics strategies during peak hours."
-    ],
-    tags: ["POS Systems", "Data Integrity", "Operations"]
-  },
-  {
-    title: "Sustainability Innovation Fellow",
-    company: "Awaji Kizuna Challenge (AYF x Pasona Group)",
-    location: "Awaji Island, Japan",
-    dates: "Apr 2024 - Jun 2024",
-    bullets: [
-      "Selected as one of the winners in a 10-week applied consulting challenge for sustainability and regional revitalisation.",
-      "Co-developed 'Awaji Eco Creations': circular economy practices, artisan empowerment, and educational tourist installations.",
-      "Analysed environmental and economic constraints for local artisans and tourism operators to inform solution design.",
-      "Presented findings to stakeholders, aligning outcomes with Pasona's sustainability vision."
-    ],
-    tags: ["Consulting", "Sustainability", "Strategy"]
+    tags: ["IT Support", "Web Management", "Design"]
   },
   {
     title: "Operations Analyst",
@@ -52,16 +25,43 @@ export const experienceData = [
     tags: ["Python", "SAP", "Oracle DB", "Automation"]
   },
   {
-    title: "Student Technical Coordinator",
-    company: "East West Institute of Technology (VTU)",
-    location: "Bengaluru, India",
-    dates: "2018 - 2022",
+    title: "Sustainability Innovation Fellow",
+    company: "Awaji Kizuna Challenge (AYF x Pasona Group)",
+    location: "Awaji Island, Japan",
+    dates: "Apr 2024 - Jun 2024",
     bullets: [
-      "Provided hands-on technical support for university computer labs, troubleshooting hardware and software issues.",
-      "Managed departmental website and created advertising materials (posters, magazines, logos).",
-      "Served as technical support during college festivals, setting up equipment and offering on-site troubleshooting."
+      "Selected as one of the winners in a 10-week applied consulting challenge for sustainability and regional revitalisation.",
+      "Co-developed 'Awaji Eco Creations': circular economy practices, artisan empowerment, and educational tourist installations.",
+      "Analysed environmental and economic constraints for local artisans and tourism operators to inform solution design.",
+      "Presented findings to stakeholders, aligning outcomes with Pasona's sustainability vision."
     ],
-    tags: ["IT Support", "Web Management", "Design"]
+    tags: ["Consulting", "Sustainability", "Strategy"]
+  },
+  {
+    title: "Customer Team Member",
+    company: "The Co-operative Group",
+    location: "London, UK",
+    dates: "Feb 2025 - Present",
+    bullets: [
+      "Support daily store operations/logistics ensuring accuracy of POS and inventory systems.",
+      "Serve 150+ customers daily with <0.01% transactional error, supporting end-of-day cash reconciliations.",
+      "Provided ground-up expertise on retail data flows to ensure accuracy and integrity of store data.",
+      "Recognised opportunities to implement effective logistics strategies during peak hours."
+    ],
+    tags: ["POS Systems", "Data Integrity", "Operations"]
+  },
+  {
+    title: "Student Consultant",
+    company: "University of Westminster x Practera",
+    location: "London, UK",
+    dates: "Jun 2025 - Jul 2025",
+    bullets: [
+      "Performed comprehensive PESTLE and SWOT analysis for Baby Bambinos, a UK-based startup, incorporating consumer behaviour and sustainability trends from 20+ industry reports and 500+ consumer data points.",
+      "Facilitated a strategic growth report forecasting a 15% rise in market share.",
+      "Coordinated a 7-member team for stakeholder presentations and technical business advice.",
+      "Received Westminster Employability Platinum Award for project execution."
+    ],
+    tags: ["PESTLE", "SWOT", "Data Analysis", "Strategy"]
   }
 ];
 
