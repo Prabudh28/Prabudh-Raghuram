@@ -96,6 +96,26 @@ async def get_status_checks():
     return status_checks
 
 
+@api_router.post("/admin/login")
+async def admin_login(data: AdminLogin):
+    if data.password == ADMIN_PASSWORD:
+        token = secrets.token_hex(32)
+        admin_tokens.add(token)
+        return {"success": True, "token": token}
+    raise HTTPException(status_code=401, detail="Invalid password")
+
+
+@api_router.get("/admin/messages")
+async def get_admin_messages(authorization: str = Header(None)):
+    if not authorization or not authorization.startswith("Bearer "):
+        raise HTTPException(status_code=401, detail="Unauthorized")
+    token = authorization.split(" ")[1]
+    if token not in admin_tokens:
+        raise HTTPException(status_code=401, detail="Invalid token")
+    contacts = await db.contact_messages.find({}, {"_id": 0}).sort("timestamp", -1).to_list(1000)
+    return contacts
+
+
 app.include_router(api_router)
 
 app.add_middleware(
