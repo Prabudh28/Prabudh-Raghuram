@@ -42,7 +42,7 @@ export default function About() {
             I'm an Analyst with enterprise experience building SQL pipelines and Power BI dashboards, and a retail insider who understands what those decisions look like at ground level.
           </p>
           <p className="font-manrope text-base text-muted-foreground leading-relaxed mb-4">
-            My background spans financial data automation at Colt Technology Services, an MSc in FinTech with Business Analytics from the University of Westminster, and hands-on e-commerce analytics — from RFM customer segmentation to LTV modelling on UK transaction data. I've worked where the data gets made and where it gets used, which means I build things that actually get acted on.
+            My background spans financial data automation at Colt Technology Services, an MSc in FinTech with Business Analytics from the University of Westminster, and hands-on e-commerce analytics, from RFM customer segmentation to LTV modelling on UK transaction data. I've worked where the data gets made and where it gets used, which means I build things that actually get acted on.
           </p>
           <p className="font-manrope text-base text-muted-foreground leading-relaxed">
             I'm currently looking for a junior or associate data analyst role in retail, e-commerce, or FinTech in London and across the UK, where I can contribute from day one with SQL, Python, and Power BI while continuing to grow in cloud analytics and AI-assisted workflows.
