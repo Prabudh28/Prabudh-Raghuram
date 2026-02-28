@@ -8,6 +8,7 @@ import { Send, CheckCircle, AlertCircle, Loader2 } from 'lucide-react';
 import axios from 'axios';
 
 const API = `${process.env.REACT_APP_BACKEND_URL}/api`;
+const GOOGLE_SCRIPT_URL = process.env.REACT_APP_GOOGLE_SCRIPT_URL;
 
 export default function Contact() {
   const [form, setForm] = useState({ name: '', email: '', message: '' });
@@ -17,13 +18,27 @@ export default function Contact() {
     e.preventDefault();
     setStatus('sending');
 
+    const payload = {
+      name: form.name,
+      email: form.email,
+      message: form.message,
+      source: 'Portfolio'
+    };
+
     try {
-      await axios.post(`${API}/contact`, {
-        name: form.name,
-        email: form.email,
-        message: form.message,
-        source: 'Portfolio'
-      });
+      // Save to MongoDB
+      await axios.post(`${API}/contact`, payload);
+
+      // Also send to Google Sheets if URL is configured
+      if (GOOGLE_SCRIPT_URL) {
+        fetch(GOOGLE_SCRIPT_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          mode: 'no-cors',
+          body: JSON.stringify(payload)
+        }).catch(() => {}); // fire and forget
+      }
+
       setStatus('success');
       setForm({ name: '', email: '', message: '' });
       setTimeout(() => setStatus('idle'), 5000);
