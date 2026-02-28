@@ -212,6 +212,13 @@ class PortfolioAPITester:
         self.test_contact_get()
         self.test_contact_validation()
         
+        # Test admin endpoints
+        print("\n🔐 Testing Admin Endpoints...")
+        admin_token = self.test_admin_login_correct()
+        self.test_admin_login_incorrect()
+        self.test_admin_messages(admin_token)
+        self.test_admin_messages_no_token()
+        
         return self.get_summary()
 
     def get_summary(self):
