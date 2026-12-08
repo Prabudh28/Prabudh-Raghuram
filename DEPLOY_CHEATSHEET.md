@@ -66,7 +66,7 @@ Key:   CORS_ORIGINS
 Value: *
 
 Key:   ADMIN_PASSWORD
-Value: REMOVED_SECRET
+Value: <a strong password of your choice>
 ```
 
 6. Click **"Create Web Service"**
@@ -133,7 +133,7 @@ https://prabudh-portfolio.onrender.com
 |-------------------|------------------------------------------|
 | Portfolio URL     | https://prabudh-portfolio.onrender.com   |
 | Backend API URL   | https://prabudh-portfolio-api.onrender.com |
-| Admin Password    | REMOVED_SECRET                              |
+| Admin Password    | value of ADMIN_PASSWORD env var             |
 | MongoDB Atlas     | cloud.mongodb.com                        |
 | Render Dashboard  | dashboard.render.com                     |
 

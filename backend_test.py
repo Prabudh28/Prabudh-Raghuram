@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 
 import requests
+import os
 import sys
 import json
 from datetime import datetime
@@ -112,7 +113,7 @@ class PortfolioAPITester:
 
     def test_admin_login_correct(self):
         """Test admin login with correct password"""
-        login_data = {"password": "REMOVED_SECRET"}
+        login_data = {"password": os.environ.get("ADMIN_PASSWORD", "")}
         
         try:
             response = requests.post(

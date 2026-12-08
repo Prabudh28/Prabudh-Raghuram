@@ -139,7 +139,7 @@ Replace `YOUR_USERNAME` with your actual GitHub username.
 | `MONGO_URL` | Your MongoDB Atlas connection string from Step 2.5 |
 | `DB_NAME` | `portfolio_db` |
 | `CORS_ORIGINS` | `*` |
-| `ADMIN_PASSWORD` | `REMOVED_SECRET` (or change to something more secure) |
+| `ADMIN_PASSWORD` | a strong password of your choice |
 
 5. Click **"Create Web Service"**
 6. Wait 2-5 minutes for it to build and deploy
@@ -254,7 +254,7 @@ Use a free service like **UptimeRobot** (https://uptimerobot.com):
 | Backend API | `https://prabudh-portfolio-api.onrender.com` |
 | MongoDB Atlas | `https://cloud.mongodb.com` |
 | Render Dashboard | `https://dashboard.render.com` |
-| Admin Password | `REMOVED_SECRET` (change this!) |
+| Admin Password | the value you set in `ADMIN_PASSWORD` |
 
 ---
 
