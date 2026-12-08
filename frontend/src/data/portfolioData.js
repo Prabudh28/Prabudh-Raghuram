@@ -12,7 +12,7 @@ export const experienceData = [
     tags: ["IT Support", "Web Management", "Design"]
   },
   {
-    title: "Operations Analyst",
+    title: "Data Analyst",
     company: "COLT Technology Services",
     location: "Bengaluru, India",
     dates: "Sep 2022 - Dec 2023",
