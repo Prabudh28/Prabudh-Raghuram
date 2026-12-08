@@ -8,3 +8,6 @@ __pycache__/
 .DS_Store
 test_reports/
 *.log
+.emergent/
+memory/
+test_result.md

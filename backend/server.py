@@ -19,7 +19,8 @@ mongo_url = os.environ['MONGO_URL']
 client = AsyncIOMotorClient(mongo_url)
 db = client[os.environ['DB_NAME']]
 
-ADMIN_PASSWORD = os.environ.get('ADMIN_PASSWORD', 'REMOVED_SECRET')
+# Set ADMIN_PASSWORD in the environment. With no password set, admin login is disabled.
+ADMIN_PASSWORD = os.environ.get('ADMIN_PASSWORD')
 admin_tokens = set()
 
 app = FastAPI()
@@ -98,7 +99,7 @@ async def get_status_checks():
 
 @api_router.post("/admin/login")
 async def admin_login(data: AdminLogin):
-    if data.password == ADMIN_PASSWORD:
+    if ADMIN_PASSWORD and secrets.compare_digest(data.password, ADMIN_PASSWORD):
         token = secrets.token_hex(32)
         admin_tokens.add(token)
         return {"success": True, "token": token}
